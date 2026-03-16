@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thank You — Belmar Naturals</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'DM Sans', sans-serif; background: linear-gradient(160deg, #eef5ff 0%, #f8f7f4 55%, #eaf6f0 100%); min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+  .card { background: white; border-radius: 24px; padding: 60px 48px; max-width: 520px; width: 90%; text-align: center; box-shadow: 0 20px 60px rgba(26,58,107,0.12); border: 1px solid rgba(30,111,197,0.12); }
+  .icon { font-size: 56px; margin-bottom: 24px; }
+  h1 { font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 300; color: #1a3a6b; margin-bottom: 16px; }
+  h1 em { font-style: italic; color: #3aaa6e; }
+  p { font-size: 16px; font-weight: 300; line-height: 1.7; color: #3d4a5c; margin-bottom: 32px; }
+  .back-btn { display: inline-block; background: linear-gradient(135deg, #1e6fc5, #1a3a6b); color: white; padding: 14px 32px; border-radius: 8px; font-size: 14px; font-weight: 500; text-decoration: none; box-shadow: 0 4px 20px rgba(30,111,197,0.25); }
+  .sub { font-size: 13px; color: #7a8a9a; margin-top: 20px; margin-bottom: 0; }
+  .contact-line { display: flex; align-items: center; justify-content: center; gap: 20px; margin-top: 20px; flex-wrap: wrap; }
+  .contact-item { font-size: 13px; color: #3d4a5c; display: flex; align-items: center; gap: 6px; }
+  .contact-item a { background: none; color: #1e6fc5; padding: 0; border-radius: 0; font-size: 13px; font-weight: 400; text-decoration: none; box-shadow: none; display: inline; }
+  .contact-item a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="icon">&#x2705;</div>
+    <h1>Enquiry <em>received.</em></h1>
+    <p>Thank you for reaching out to Belmar Naturals. We&#39;ve received your enquiry and will be in touch with you shortly.</p>
+    <a class="back-btn" href="/index.html">&#8592; Back to Belmar Naturals</a>
+    <div class="contact-line">
+      <span class="contact-item">&#128231; <span class="js-email"></span></span>
+      <span class="contact-item">&#128222; <a href="tel:+919829532077">+91 98295 32077</a></span>
+    </div>
+  </div>
+<script>
+(function(){
+  var p1='mail';var p2='to:';
+  var u='agrocon.int';var d='gmail.com';
+  var addr=u+'@'+d;
+  document.querySelectorAll('.js-email').forEach(function(el){
+    var a=document.createElement('a');
+    a.href=p1+p2+addr;
+    a.textContent=addr;
+    a.style.color='#1e6fc5';
+    a.style.textDecoration='none';
+    el.appendChild(a);
+  });
+})();
+</script>
+</body>
+</html>
